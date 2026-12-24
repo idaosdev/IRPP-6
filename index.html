@@ -66,6 +66,20 @@
       padding: 64px 0;
     }
 
+    .status {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 4px 10px;
+      margin-bottom: 16px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--red);
+      border: 1px solid var(--red);
+      border-radius: 3px;
+    }
+
     h1 {
       font-size: 3rem;
       font-weight: 800;
@@ -162,8 +176,9 @@
   </header>
 
   <main class="wrap">
+    <div class="status">В разработке</div>
     <h1>IRPP <span>6</span></h1>
-    <p class="lead">Симулятор реакторного комплекса на Godot 4. Наследник IRPP 5 с переработанным ядром, расширенными системами управления объектом и монорельсом.</p>
+    <p class="lead">Симулятор реакторного комплекса. Наследник IRPP 5 с переработанным ядром, расширенными системами управления объектом и монорельсом.</p>
 
     <div class="downloads">
       <a href="https://github.com/idaosdev/IRPP-6/releases/download/IRPP/IRPP-6-linux.zip" class="btn btn-primary">Скачать для Linux</a>
@@ -189,7 +204,7 @@
   <footer>
     <div class="wrap foot-inner">
       <span>ida community</span>
-      <span>Linux / Windows</span>
+      <span>Linux / Windows &bull; В разработке</span>
     </div>
   </footer>
 
