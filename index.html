@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IRPP 6 — ida community</title>
+  <style>
+    :root {
+      --bg: #080808;
+      --surface: #111111;
+      --border: #222222;
+      --red: #d91e2a;
+      --red-hover: #f22633;
+      --text: #ededed;
+      --muted: #7a7a7a;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      height: 64px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.1rem;
+      letter-spacing: 1px;
+    }
+
+    .brand span { color: var(--red); }
+
+    .studio {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 64px 0;
+    }
+
+    h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      margin-bottom: 16px;
+      letter-spacing: 0.5px;
+    }
+
+    h1 span { color: var(--red); }
+
+    .lead {
+      color: var(--muted);
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin-bottom: 36px;
+    }
+
+    .downloads {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 64px;
+    }
+
+    .btn {
+      padding: 13px 26px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      border-radius: 4px;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    .btn-primary {
+      background: var(--red);
+      border-color: var(--red);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--red-hover);
+      border-color: var(--red-hover);
+    }
+
+    .btn:hover {
+      border-color: var(--red);
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      border-top: 1px solid var(--border);
+      padding-top: 40px;
+    }
+
+    @media (max-width: 720px) {
+      .features { grid-template-columns: 1fr; }
+    }
+
+    .feat h3 {
+      font-size: 1rem;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .feat p {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .foot-inner {
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap nav">
+      <div class="brand">IRPP <span>6</span></div>
+      <div class="studio">ida community</div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>IRPP <span>6</span></h1>
+    <p class="lead">Симулятор реакторного комплекса на Godot 4. Наследник IRPP 5 с переработанным ядром, расширенными системами управления объектом и монорельсом.</p>
+
+    <div class="downloads">
+      <a href="https://github.com/idaosdev/IRPP-6/releases/download/IRPP/IRPP-6-linux.zip" class="btn btn-primary">Скачать для Linux</a>
+      <a href="https://github.com/idaosdev/IRPP-6/releases/download/IRPP/IRPP-6-windows.exe" class="btn">Скачать для Windows</a>
+    </div>
+
+    <div class="features">
+      <div class="feat">
+        <h3>Ядро реактора</h3>
+        <p>Обновлённая механика стабилизации, охлаждения и аварийных протоколов комплекса.</p>
+      </div>
+      <div class="feat">
+        <h3>Системы объекта</h3>
+        <p>Инженерные терминалы, контроль доступа по ключам и полноценная работа с инфраструктурой.</p>
+      </div>
+      <div class="feat">
+        <h3>Транспорт и сеть</h3>
+        <p>Управляемый монорельс между секторами и мультиплеерная синхронизация персонала.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <span>ida community</span>
+      <span>Linux / Windows</span>
+    </div>
+  </footer>
+
+</body>
+</html>
